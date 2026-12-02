@@ -65,9 +65,8 @@ Display all filtered images using a grid layout for comparison.
 
 ##  Developed By
 
-- **Name:** ____________________________  
-- **Register No:** ______________________  
-
+- **Name:** Rajathurai K
+- **Register No:** 212225100036
 ---
 
 ##  Output
@@ -83,6 +82,9 @@ Display all filtered images using a grid layout for comparison.
 
 - Laplacian kernel enhances edges and fine details  
 - Laplacian operator detects edges clearly in grayscale  
+
+
+![alt text](output-01.png)
 
 ---
 
